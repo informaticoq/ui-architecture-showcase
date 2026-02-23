@@ -32,60 +32,62 @@ Este proyecto es un "Showcase" (demostración técnica) extraído de un entorno 
 ### 🚀 Instalación y Ejecución Local
 
 1. Clona el repositorio:
-   \`\`\`bash
-   git clone https://github.com/TU_USUARIO/uixtra-core.git
-   \`\`\`
-2. Instala las dependencias:
-   \`\`\`bash
-   npm install
-   \`\`\`
-3. Inicia el servidor de desarrollo:
-   \`\`\`bash
-   npm run dev
-   \`\`\`
-4. Abre [http://localhost:3000](http://localhost:3000) en tu navegador.
+   ```bash
+   git clone [https://github.com/informaticoq/ui-architecture-showcase.git](https://github.com/informaticoq/ui-architecture-showcase.git)
+Instala las dependencias:
 
----
+Bash
+npm install
+Inicia el servidor de desarrollo:
 
-<br>
+Bash
+npm run dev
+Abre http://localhost:3000 en tu navegador.
 
-## 🇬🇧 English Version
-
-A production-ready reference architecture built with **Next.js 16** and **React 19**. This repository demonstrates advanced frontend development patterns, scalable UI design, and client-side code compilation.
+🇬🇧 English Version
+A production-ready reference architecture built with Next.js 16 and React 19. This repository demonstrates advanced frontend development patterns, scalable UI design, and client-side code compilation.
 
 This project is a technical showcase extracted from a real-world production environment, designed to illustrate the implementation of complex components without exposing the underlying business logic or databases.
 
-### ✨ Key Technical Features
+✨ Key Technical Features
+Dynamic AST (Abstract Syntax Tree) Rendering: Implementation of react-live to parse raw strings via Regex, strip imports, and render interactive React components (including Framer Motion animations) directly in the browser.
 
-* **Dynamic AST (Abstract Syntax Tree) Rendering:** Implementation of `react-live` to parse raw strings via Regex, strip imports, and render interactive React components (including Framer Motion animations) directly in the browser.
-* **Integrated Sandpack Engine:** Usage of `@codesandbox/sandpack-react` to create a secure, in-browser code execution environment.
-* **State Management & Simulated Security:** Implementation of `Context API` to handle user sessions, injecting conditional UI locks (Paywalls) based on authentication states.
-* **Design Engineering (UI/UX):**
-    * Direct manipulation of the **HTML5 Canvas** API (`ctx`) tied to React's lifecycle (`requestAnimationFrame`) for high-performance background animations.
-    * Strongly typed design system using **Tailwind CSS**, global CSS variables, and native `Dark/Light Mode` support with persistence.
-* **Next.js 16 Optimization:** Full leverage of the `app` directory (App Router), font optimization (`next/font`), and modular structuring of complex layouts.
+Integrated Sandpack Engine: Usage of @codesandbox/sandpack-react to create a secure, in-browser code execution environment.
 
-### 🛠️ Tech Stack
+State Management & Simulated Security: Implementation of Context API to handle user sessions, injecting conditional UI locks (Paywalls) based on authentication states.
 
-* **Framework:** Next.js 16.1 (App Router)
-* **Core:** React 19, TypeScript
-* **Styling:** Tailwind CSS, clsx, tailwind-merge
-* **Animations & Interactivity:** Framer Motion, HTML5 Canvas
-* **Client Compilation:** Sandpack, React Live, Babel Compiler
-* **Icons:** Lucide React
+Design Engineering (UI/UX):
 
-### 🚀 Local Setup
+Direct manipulation of the HTML5 Canvas API (ctx) tied to React's lifecycle (requestAnimationFrame) for high-performance background animations.
 
-1. Clone the repository:
-   \`\`\`bash
-   git clone https://github.com/YOUR_USERNAME/uixtra-core.git
-   \`\`\`
-2. Install dependencies:
-   \`\`\`bash
-   npm install
-   \`\`\`
-3. Start the development server:
-   \`\`\`bash
-   npm run dev
-   \`\`\`
-4. Open [http://localhost:3000](http://localhost:3000) with your browser.
+Strongly typed design system using Tailwind CSS, global CSS variables, and native Dark/Light Mode support with persistence.
+
+Next.js 16 Optimization: Full leverage of the app directory (App Router), font optimization (next/font), and modular structuring of complex layouts.
+
+🛠️ Tech Stack
+Framework: Next.js 16.1 (App Router)
+
+Core: React 19, TypeScript
+
+Styling: Tailwind CSS, clsx, tailwind-merge
+
+Animations & Interactivity: Framer Motion, HTML5 Canvas
+
+Client Compilation: Sandpack, React Live, Babel Compiler
+
+Icons: Lucide React
+
+🚀 Local Setup
+Clone the repository:
+
+Bash
+git clone [https://github.com/informaticoq/ui-architecture-showcase.git](https://github.com/informaticoq/ui-architecture-showcase.git)
+Install dependencies:
+
+Bash
+npm install
+Start the development server:
+
+Bash
+npm run dev
+Open http://localhost:3000 with your browser.
